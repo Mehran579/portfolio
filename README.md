@@ -6,9 +6,8 @@ My personal game dev portfolio: a loud, paper-and-ink, **neo-brutalist** site wi
 
 🌐 **Live site:** https://mehran579.github.io/portfolio/
 
-<!-- Add a screenshot of the homepage here, e.g.
-![Homepage](docs/homepage.png)
--->
+
+<img width="428" height="701" alt="image" src="https://github.com/user-attachments/assets/5f7ffbea-8181-42ac-8883-17a22f4ea5bc" />
 
 ---
 
