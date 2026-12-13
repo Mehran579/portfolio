@@ -52,7 +52,7 @@ Every project also gets its **own project page** with a hero video and a "what I
 - **No framework, no bundler, no npm.** Open the files in a browser and it works.
 - **Data-driven cards.** Games live in a plain array in `js/games.js` and prototypes in `js/cooking.js`. Small renderers (`games-renderer.js`, `cooking-renderer.js`) turn them into cards, so adding a project is mostly editing one object.
 - **Self-updating counts.** The hero and section headings ("Ten projects", "The other nine") are computed from the data by a tiny number-to-words function and written into `data-project-count` elements.
-- **Full-width skills row.** The About section keeps the personal devlog and skills list in separate rows; the skills span the full content width.
+- **Full-width skills row.** The About section keeps the personal devlog and skills list in separate rows. Skills are ordered from core Unity/C# gameplay programming, through gameplay and technical systems, to production, collaboration, and art tools; project-backed additions include NavMesh AI, dialogue events, wind simulation, physics-driven flight, roguelite progression, and audio-reactive systems.
 - **Media fallbacks.** The renderer picks a `<video>` or `<img>` from the file extension, and shows a "slot" placeholder if the media is missing or fails to load.
 - **Project analysis viewer.** Where a project page includes a flowchart, it opens in a native `<dialog>` lightbox with **mouse wheel zoom, drag to pan, pinch zoom on touch, and zoom buttons** (`js/project-breakdown.js`). Zoom ranges from 1× to 6× and panning is clamped to the image bounds.
 - **Responsive.** Layouts adapt at **800px** and **500px** breakpoints.
