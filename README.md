@@ -17,13 +17,13 @@ My personal game dev portfolio: a loud, paper-and-ink, **neo-brutalist** site wi
 | --- | --- |
 | **Hero** | Who I am, four competing taglines, and a taped-on photo card with a "bug count: classified" |
 | **01 / Technical centerpiece** | The flagship: *A Knight With 2 Guns: Trapped Without a Sun*, with an autoplaying clip, a spec grid, and links |
-| **02 / Shipped games** | A card grid of the nine other games, each with a looping video, a hook, bullets, tags, and links |
+| **02 / Shipped games** | A card grid of the ten other games, each with a looping video, a hook, bullets, tags, and links |
 | **03 / Unfinished on purpose** | The "Currently Cooking" prototypes: *Back of a Notebook*, *Desk Bud*, and *DA Beach* |
 | **04 / The devlog entry** | The honest "boring stuff" about me, followed by a full-width skills list |
 | **05 / Receipts** | Devlog and itch.io links |
 | **06 / Final boss** | Contact links and a very serious call to action |
 
-Every game also gets its **own project page** with a hero video and a "what I built" breakdown. Pages with a project analysis flowchart include an interactive viewer you can zoom and pan.
+Every project also gets its **own project page** with a hero video and a "what I built" breakdown. Pages with a project analysis flowchart include an interactive viewer you can zoom and pan.
 
 ---
 
@@ -34,6 +34,7 @@ Every game also gets its **own project page** with a hero video and a "what I bu
 | **A Knight With 2 Guns** *(flagship)* | 3D third-person wave shooter | [itch.io](https://mehran13579.itch.io/a-knight-with-2-guns-trapped-without-a-sun) | [repo](https://github.com/Mehran579/3droguelikerepo) |
 | **Farm Simulator** | IIIT N Game Jam: Tantrafiesta | [itch.io](https://mehran13579.itch.io/farm-simulator) | [repo](https://github.com/Mehran579/farm-simulator-repo-new) |
 | **Wind & Physics Simulation** | Technical task | [Google Drive](https://drive.google.com/drive/folders/1KovreB3hnI7imilEqqm-iBtaDjDS-G8n) | [repo](https://github.com/Mehran579/Unity_Wind_Physics_Task_MdMehran) |
+| **Crescendo** | MFG Gamblers' Jam | [itch.io](https://mehran13579.itch.io/crescendo) | [repo](https://github.com/Mehran579/Crescendo) |
 | **Loots** | Neon Arena Roguelite | [itch.io](https://mehran13579.itch.io/loots-updated) | [repo](https://github.com/Mehran579/loots2) |
 | **Inverted 101** | Geek N Jam | [itch.io](https://mehran13579.itch.io/inverted-101) | [repo](https://github.com/Mehran579/Inverted-101) |
 | **Walking on Shells** | Club Club Jam Jam | [itch.io](https://mehran13579.itch.io/walking-on-shells) | [repo](https://github.com/Mehran579/walking-on-egg-shells) |
@@ -122,7 +123,9 @@ python -m http.server 8000      # then open http://localhost:8000
    ```
 
 3. **Copy an existing page** from `games/` to `games/<slug>.html` and edit the text, video, and breakdown image path.
-4. The card, the project counts, and the "View project" link update automatically.
+4. Give each dedicated project page three relevant CTAs: a play link for games or Google Drive for simulations, a source/repository link, and a return link ("All Games" or "All Projects"). Don't duplicate destinations or add a separate video CTA; the homepage already shows gameplay videos.
+5. Update this README whenever project details, links, pages, or portfolio behavior change. Keep the project table and structure accurate.
+6. The card, the project counts, and the "View project" link update automatically.
 
 To add a prototype to the **Currently Cooking** page, add an object to `js/cooking.js` the same way.
 
@@ -138,6 +141,8 @@ portfolio/
 │   ├── knight.html          # Flagship
 │   ├── farm-simulator.html
 │   ├── wind-and-physics-simulation.html
+│   ├── crescendo.html
+│   ├── loots.html
 │   ├── inverted-101.html
 │   ├── walking-on-shells.html
 │   ├── marching-buddies.html
