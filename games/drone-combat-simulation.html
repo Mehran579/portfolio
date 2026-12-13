@@ -6,6 +6,7 @@
 <title>Drone Sim // MEHRAN</title>
 <meta name="description" content="A Unity 3D drone combat prototype with physics-based flight, missile attacks, explosion forces, and NavMesh enemy AI.">
 <link rel="stylesheet" href="../css/style.css">
+<script src="../js/project-breakdown.js?v=5" defer></script>
 </head>
 <body>
 <div class="noise"></div>
@@ -89,6 +90,14 @@
       </ul>
     </aside>
   </div>
+  <div class="wrap" style="margin-top:100px;">
+    <div class="eyebrow">THE BREAKDOWN</div>
+    <h2>HOW I BUILT IT</h2>
+    <button class="breakdown-image-trigger" type="button" data-breakdown-image="../assets/games/drone sim/drone-sim-project-analysis.png" data-breakdown-title="Drone Sim system diagram" aria-label="Open full Drone Sim system diagram">
+      <img src="../assets/games/drone sim/drone-sim-project-analysis.png" alt="Project analysis diagram for Drone Sim showing arena setup, controls, fixed-update flight, missile launch, impact physics, patrol AI, combat states, and death behavior" loading="lazy">
+    </button>
+    <p class="breakdown-zoom-cue">Click the diagram to zoom and pan</p>
+  </div>
 </section>
 </main>
 
@@ -109,5 +118,19 @@
     <div class="footer-small">One more game, then sleep. Probably.</div>
   </div>
 </footer>
+<dialog class="breakdown-lightbox" aria-label="Project breakdown image viewer">
+  <div class="breakdown-lightbox-content">
+    <div class="breakdown-lightbox-toolbar">
+      <button type="button" data-breakdown-zoom="out" aria-label="Zoom out">−</button>
+      <button type="button" data-breakdown-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" data-breakdown-zoom="reset">FIT WIDTH</button>
+      <button class="breakdown-lightbox-close" type="button" data-breakdown-close>CLOSE ×</button>
+    </div>
+    <div class="breakdown-lightbox-stage" data-breakdown-stage>
+      <img alt="">
+    </div>
+    <p class="breakdown-lightbox-hint">Pinch or scroll to zoom · Drag to pan · FIT WIDTH to reset · Esc to close</p>
+  </div>
+</dialog>
 </body>
 </html>
