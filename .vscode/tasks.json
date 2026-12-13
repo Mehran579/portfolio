@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Serve portfolio root",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"http.server",
+				"8000",
+				"--directory",
+				"C:\\Users\\Mehran\\Desktop\\Unity Projects\\portfolio"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

@@ -17,13 +17,13 @@ My personal game dev portfolio: a loud, paper-and-ink, **neo-brutalist** site wi
 | --- | --- |
 | **Hero** | Who I am, four competing taglines, and a taped-on photo card with a "bug count: classified" |
 | **01 / Technical centerpiece** | The flagship: *A Knight With 2 Guns: Trapped Without a Sun*, with an autoplaying clip, a spec grid, and links |
-| **02 / Shipped games** | A card grid of the seven other games, each with a looping video, a hook, bullets, tags, and links |
+| **02 / Shipped games** | A card grid of the nine other games, each with a looping video, a hook, bullets, tags, and links |
 | **03 / Unfinished on purpose** | The "Currently Cooking" prototypes: *Back of a Notebook*, *Desk Bud*, and *DA Beach* |
-| **04 / The devlog entry** | The honest "boring stuff" about me, plus a skills list |
+| **04 / The devlog entry** | The honest "boring stuff" about me, followed by a full-width skills list |
 | **05 / Receipts** | Devlog and itch.io links |
 | **06 / Final boss** | Contact links and a very serious call to action |
 
-Every game also gets its **own project page** with a hero video, a "what I built" breakdown, and an interactive **project analysis flowchart** you can zoom and pan.
+Every game also gets its **own project page** with a hero video and a "what I built" breakdown. Pages with a project analysis flowchart include an interactive viewer you can zoom and pan.
 
 ---
 
@@ -34,9 +34,11 @@ Every game also gets its **own project page** with a hero video, a "what I built
 | **A Knight With 2 Guns** *(flagship)* | 3D third-person wave shooter | [itch.io](https://mehran13579.itch.io/a-knight-with-2-guns-trapped-without-a-sun) | [repo](https://github.com/Mehran579/3droguelikerepo) |
 | **Farm Simulator** | IIIT N Game Jam: Tantrafiesta | [itch.io](https://mehran13579.itch.io/farm-simulator) | [repo](https://github.com/Mehran579/farm-simulator-repo-new) |
 | **Wind & Physics Simulation** | Technical task | [Google Drive](https://drive.google.com/drive/folders/1KovreB3hnI7imilEqqm-iBtaDjDS-G8n) | [repo](https://github.com/Mehran579/Unity_Wind_Physics_Task_MdMehran) |
+| **Loots** | Neon Arena Roguelite | [itch.io](https://mehran13579.itch.io/loots-updated) | [repo](https://github.com/Mehran579/loots2) |
 | **Inverted 101** | Geek N Jam | [itch.io](https://mehran13579.itch.io/inverted-101) | [repo](https://github.com/Mehran579/Inverted-101) |
 | **Walking on Shells** | Club Club Jam Jam | [itch.io](https://mehran13579.itch.io/walking-on-shells) | [repo](https://github.com/Mehran579/walking-on-egg-shells) |
 | **Marching Buddies** | Brainless Game Jam 2026 | [itch.io](https://mehran13579.itch.io/marching-buddies) | [repo](https://github.com/Mehran579/Marching-Buddies) |
+| **Drone Sim** | Unity skill assessment prototype | [project files](https://drive.google.com/drive/folders/1wuJosq86xEcOhkyv9n3pV3x0jXEovHQY?usp=sharing) | [repo](https://github.com/Mehran579/unity-skill-assement-task-mehran) |
 | **Boxing 2.5D** | First hands with 3D | [itch.io](https://mehran13579.itch.io/boxing-unity-25d-2nd) | [repo](https://github.com/Mehran579/BOXXIng-2.5d) |
 | **Dishwasher vs Dish** | Roguelite | [itch.io](https://mehran13579.itch.io/dish-vs-dishwasher) | [repo](https://github.com/Mehran579/DishWasherVsDish) |
 
@@ -48,9 +50,10 @@ Every game also gets its **own project page** with a hero video, a "what I built
 
 - **No framework, no bundler, no npm.** Open the files in a browser and it works.
 - **Data-driven cards.** Games live in a plain array in `js/games.js` and prototypes in `js/cooking.js`. Small renderers (`games-renderer.js`, `cooking-renderer.js`) turn them into cards, so adding a project is mostly editing one object.
-- **Self-updating counts.** The hero and section headings ("Eight projects", "The other seven") are computed from the data by a tiny number-to-words function and written into `data-project-count` elements.
+- **Self-updating counts.** The hero and section headings ("Ten projects", "The other nine") are computed from the data by a tiny number-to-words function and written into `data-project-count` elements.
+- **Full-width skills row.** The About section keeps the personal devlog and skills list in separate rows; the skills span the full content width.
 - **Media fallbacks.** The renderer picks a `<video>` or `<img>` from the file extension, and shows a "slot" placeholder if the media is missing or fails to load.
-- **Project analysis viewer.** On each game page, the flowchart opens in a native `<dialog>` lightbox with **mouse wheel zoom, drag to pan, pinch zoom on touch, and zoom buttons** (`js/project-breakdown.js`). Zoom ranges from 1× to 6× and panning is clamped to the image bounds.
+- **Project analysis viewer.** Where a project page includes a flowchart, it opens in a native `<dialog>` lightbox with **mouse wheel zoom, drag to pan, pinch zoom on touch, and zoom buttons** (`js/project-breakdown.js`). Zoom ranges from 1× to 6× and panning is clamped to the image bounds.
 - **Responsive.** Layouts adapt at **800px** and **500px** breakpoints.
 - **Cache busting** with `?v=` query strings on the stylesheet and scripts.
 
@@ -106,7 +109,7 @@ python -m http.server 8000      # then open http://localhost:8000
 
    ```js
    {
-     "num": "02H / SOME JAM",
+     "num": "02J / SOME JAM",
      "slug": "my-new-game",
      "title": "My New Game",
      "hook": "One line that sells it.",
@@ -138,6 +141,7 @@ portfolio/
 │   ├── inverted-101.html
 │   ├── walking-on-shells.html
 │   ├── marching-buddies.html
+│   ├── drone-combat-simulation.html
 │   ├── boxing-2-5d.html
 │   └── dishwasher-vs-dish.html
 ├── css/

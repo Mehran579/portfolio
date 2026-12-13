@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crescendo // MEHRAN</title>
+<meta name="description" content="Crescendo — a dual-control rhythm arcade survival game built in Unity 6 for The MFG Gambler's Jam.">
+<link rel="stylesheet" href="../css/style.css?v=9">
+<script src="../js/project-breakdown.js?v=5" defer></script>
+</head>
+<body>
+<div class="noise"></div>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="logo"><a href="../index.html" style="text-decoration:none">MEHRAN <span>// GAME DEV</span></a></div>
+    <nav>
+      <a href="../index.html#games">games</a>
+      <a href="../index.html#cooking">cooking</a>
+      <a href="../index.html#about">the boring stuff</a>
+      <a href="../index.html#contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="back-row">
+  <div class="wrap"><a href="../index.html#games">← back to all games</a></div>
+</div>
+
+<main>
+<section class="project-hero cyan">
+  <div class="wrap">
+    <div class="project-top">
+      <div>
+        <div class="project-label">02C / MFG GAMBLERS' JAM</div>
+        <h1 class="project-title">Crescendo</h1>
+        <div class="project-hook">Tim follows the mouse. Jim follows the keys. The 11th bar changes everything.</div>
+      </div>
+      <div class="project-intro">A 3D rhythm arcade survival game made for The MFG Gambler's Jam. You control Tim with the mouse and Jim with the keyboard while both share a 5x5 disco floor, ten tracks and one health pool.</div>
+    </div>
+    <div class="project-media">
+      <video autoplay muted loop playsinline preload="metadata" aria-label="Crescendo gameplay">
+        <source src="../assets/games/crescendo/crescendo.mp4" type="video/mp4">
+      </video>
+      <div class="media-empty">DROP YOUR GAMEPLAY CLIP IN<br>assets/games/crescendo/crescendo.mp4</div>
+    </div>
+  </div>
+</section>
+
+<section class="project-body">
+  <div class="wrap project-grid">
+    <div>
+      <div class="eyebrow">THE ACTUAL STUFF</div>
+      <h2>WHAT I BUILT</h2>
+      <div class="project-copy">
+        <p>Crescendo combines tile-grid survival with an actual music state machine. Tim follows mouse clicks while Jim uses the keyboard. Both dancers share health and score as a 5x5 disco floor shifts between blue safety, yellow warnings, red damage and green healing.</p>
+        <p>Each of ten tracks drives its own HYPED UP sequence at bar 11. Patterns double in speed, movement changes to tile dashes, and music-reactive effects push the club into overdrive while the shared score climbs faster.</p>
+      </div>
+      <div class="project-tags">
+        <span class="project-tag">UNITY 6</span>
+        <span class="project-tag">C#</span>
+        <span class="project-tag">3D</span>
+        <span class="project-tag">DUAL CONTROL</span>
+        <span class="project-tag">URP</span>
+        <span class="project-tag">AUDIO REACTIVE</span>
+      </div>
+      <div class="system-list">
+        <div class="system-item">5x5 pattern floor</div>
+        <div class="system-item">Tim and Jim controls</div>
+        <div class="system-item">Shared health and score</div>
+        <div class="system-item">HYPED UP state machine</div>
+        <div class="system-item">FFT and beat visuals</div>
+        <div class="system-item">Pause and game-over UI</div>
+      </div>
+      <div class="project-cta">
+        <a class="project-button" href="https://mehran13579.itch.io/crescendo" target="_blank" rel="noopener">PLAY ON ITCH.IO →</a>
+        <a class="project-button dark" href="https://github.com/Mehran579/Crescendo.git" target="_blank" rel="noopener">VIEW SOURCE ON GITHUB →</a>
+        <a class="project-button" href="../index.html#games">← ALL GAMES</a>
+      </div>
+    </div>
+    <aside class="project-aside">
+      <h3>THE<br>MECHANICS</h3>
+      <ul class="project-bullets">
+        <li>Blue tiles are safe; yellow warns, then red damages once per pattern.</li>
+        <li>Purple tiles become green healing tiles for both players to use.</li>
+        <li>Jim walks with WASD or arrow keys; Tim moves toward mouse clicks.</li>
+        <li>During HYPED UP, Jim dashes by direction while Tim dashes directly to a clicked tile.</li>
+        <li>The level rises every ten seconds and permanently scales danger and score.</li>
+        <li>During HYPED UP, movement becomes tile dashes and every pattern runs twice as fast.</li>
+        <li>Disco lights, equalizer bars, lasers, strobe and cameras react to the active track.</li>
+      </ul>
+    </aside>
+  </div>
+  <div class="wrap" style="margin-top:100px;">
+    <div class="eyebrow">THE BREAKDOWN</div>
+    <h2>HOW I BUILT IT</h2>
+    <button class="breakdown-image-trigger" type="button" data-breakdown-image="../assets/games/crescendo/crescendo.png" data-breakdown-title="Crescendo system diagram" aria-label="Open full Crescendo system diagram">
+      <img src="../assets/games/crescendo/crescendo.png" alt="Project analysis diagram for Crescendo showing menus, the 5x5 floor, pattern loop, damage and healing rules, HYPED UP mode, music visuals and game over flow" loading="lazy">
+    </button>
+    <p class="breakdown-zoom-cue">Click the diagram to zoom and pan</p>
+  </div>
+</section>
+</main>
+
+<nav class="project-pagination wrap" aria-label="Project navigation">
+  <a class="project-pagination-link previous" href="wind-and-physics-simulation.html" aria-label="Previous project: Wind &amp; Physics Simulation" rel="prev">
+    <span class="project-pagination-arrow" aria-hidden="true">←</span>
+    <span><span class="project-pagination-label">PREVIOUS PROJECT</span><span class="project-pagination-title">Wind &amp; Physics</span></span>
+  </a>
+  <a class="project-pagination-link next" href="loots.html" aria-label="Next project: Loots" rel="next">
+    <span><span class="project-pagination-label">NEXT PROJECT</span><span class="project-pagination-title">Loots</span></span>
+    <span class="project-pagination-arrow" aria-hidden="true">→</span>
+  </a>
+</nav>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap footer-grid">
+    <div class="logo">MEHRAN <span>// GAME DEV</span></div>
+    <div class="footer-small">One more game, then sleep. Probably.</div>
+  </div>
+</footer>
+<dialog class="breakdown-lightbox" aria-label="Project breakdown image viewer">
+  <div class="breakdown-lightbox-content">
+    <div class="breakdown-lightbox-toolbar">
+      <button type="button" data-breakdown-zoom="out" aria-label="Zoom out">−</button>
+      <button type="button" data-breakdown-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" data-breakdown-zoom="reset">FIT WIDTH</button>
+      <button class="breakdown-lightbox-close" type="button" data-breakdown-close>CLOSE ×</button>
+    </div>
+    <div class="breakdown-lightbox-stage" data-breakdown-stage>
+      <img alt="">
+    </div>
+    <p class="breakdown-lightbox-hint">Pinch or scroll to zoom · Drag to pan · FIT WIDTH to reset · Esc to close</p>
+  </div>
+</dialog>
+</body>
+</html>

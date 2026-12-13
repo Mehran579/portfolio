@@ -44,7 +44,31 @@ const games = [
     "gitRepo": "https://github.com/Mehran579/Unity_Wind_Physics_Task_MdMehran.git",
   },
   {
-    "num": "02C / NEON ARENA ROGUELITE",
+    "num": "02C / MFG GAMBLERS' JAM",
+    "slug": "crescendo",
+    "title": "Crescendo",
+    "hook": "Tim follows the mouse. Jim follows the keys. The 11th bar changes everything.",
+    "media": "assets/games/crescendo/crescendo.mp4",
+    "bullets": [
+      "Control Tim with the mouse and Jim with the keyboard, sharing one health pool.",
+      "Yellow warnings become lethal red tiles while purple healing tiles turn green.",
+      "The 11th bar triggers a two-times-speed HYPED UP state.",
+      "Procedural club visuals react to FFT audio, lighting, cameras and player actions."
+    ],
+    "tags": [
+      "UNITY 6",
+      "C#",
+      "3D",
+      "DUAL CONTROL",
+      "RHYTHM SURVIVAL",
+      "AUDIO REACTIVE"
+    ],
+    "link": "https://mehran13579.itch.io/crescendo",
+    "linkLabel": "ITCH.IO",
+    "gitRepo": "https://github.com/Mehran579/Crescendo.git"
+  },
+  {
+    "num": "02D / NEON ARENA ROGUELITE",
     "slug": "loots",
     "title": "Loots",
     "hook": "Draw a line. Close the loop. Turn the arena against its enemies.",
@@ -65,7 +89,7 @@ const games = [
     "gitRepo": "https://github.com/Mehran579/loots2.git"
   },
   {
-    "num": "02D / GEEK N JAM",
+    "num": "02E / GEEK N JAM",
     "slug": "inverted-101",
     "title": "Inverted 101",
     "hook": "The floor is the ceiling. The ceiling is also the floor. The rest is booby-trapped. Good luck.",
@@ -86,7 +110,7 @@ const games = [
     "gitRepo": "https://github.com/Mehran579/Inverted-101.git"
   },
   {
-    "num": "02E / CLUB CLUB JAM JAM",
+    "num": "02F / CLUB CLUB JAM JAM",
     "slug": "walking-on-shells",
     "title": "Walking on Shells",
     "hook": "Chicken. Eggs. Humans. Crustaceans. Obviously an action tower defense.",
@@ -106,7 +130,7 @@ const games = [
     "gitRepo": "https://github.com/Mehran579/walking-on-egg-shells.git"
   },
   {
-    "num": "02F / Brainless GAME JAM 2026",
+    "num": "02G / Brainless GAME JAM 2026",
     "slug": "marching-buddies",
     "title": "Marching Buddies",
     "hook": "Five heroes. One active power. Zero time to argue about it.",
@@ -126,7 +150,7 @@ const games = [
     "gitRepo": "https://github.com/Mehran579/Marching-Buddies.git"
   },
   {
-    "num": "02G / UNITY SKILL ASSESSMENT",
+    "num": "02H / UNITY SKILL ASSESSMENT",
     "slug": "drone-combat-simulation",
     "title": "Drone Sim",
     "hook": "Pilot a physics-driven drone. Patrols are optional; missiles are not.",
@@ -149,7 +173,7 @@ const games = [
     "gitRepo": "https://github.com/Mehran579/unity-skill-assement-task-mehran.git"
   },
   {
-    "num": "02H / FIRST HANDS WITH 3D",
+    "num": "02I / FIRST HANDS WITH 3D",
     "slug": "boxing-2-5d",
     "title": "Boxing 2.5D",
     "hook": "Move, jump, punch, dodge. The opponent has a plan. Sort of.",
@@ -170,7 +194,7 @@ const games = [
     "gitRepo": "https://github.com/Mehran579/BOXXIng-2.5d.git"
   },
   {
-    "num": "02I / ROGUELITE",
+    "num": "02J / ROGUELITE",
     "slug": "dishwasher-vs-dish",
     "title": "Dishwasher vs Dish",
     "hook": "You are dish soap. The cutlery has unionized.",

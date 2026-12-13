@@ -46,7 +46,7 @@ function renderGames(){
         <div class="hook">${game.hook}</div>
         <ul>${game.bullets.map(b=>`<li>${b}</li>`).join("")}</ul>
         <div class="tags">${game.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
-        <div class="card-actions"><a class="card-link" href="games/${game.slug}.html">VIEW PROJECT →</a><a class="card-link secondary" href="${game.link}" target="_blank" rel="noopener">${game.linkLabel || "ITCH.IO"} ↗</a>${game.gitRepo && game.gitRepo !== "insert repo here" ? `<a class="card-link secondary" href="${game.gitRepo}" target="_blank" rel="noopener">GIT REPO ↗</a>` : `<span class="card-link secondary" aria-disabled="true" title="Add this game's repository URL in games.js">GIT REPO</span>`}</div>
+        <div class="card-actions"><a class="card-link" href="games/${game.slug}.html">VIEW PROJECT →</a><a class="card-link secondary" href="${game.link}" target="_blank" rel="noopener">${game.linkLabel || "ITCH.IO"} ↗</a>${game.gitRepo && game.gitRepo !== "insert repo here" && game.gitRepo !== game.link ? `<a class="card-link secondary" href="${game.gitRepo}" target="_blank" rel="noopener">GIT REPO ↗</a>` : game.gitRepo === "insert repo here" ? `<span class="card-link secondary" aria-disabled="true" title="Add this game's repository URL in games.js">GIT REPO</span>` : ""}</div>
       </div>
     </article>`).join("");
   const otherProjectCount=grid.querySelectorAll(".game-card").length;
@@ -60,6 +60,11 @@ function renderGames(){
       const words=numberToWords(value);
       count.textContent=words.charAt(0).toUpperCase()+words.slice(1);
     }
+  });
+  const itchCount=games.filter(game=>typeof game.link==="string" && game.link.includes("itch.io")).length;
+  document.querySelectorAll("[data-itch-count]").forEach(count=>{
+    const words=numberToWords(itchCount);
+    count.textContent=words.charAt(0).toUpperCase()+words.slice(1);
   });
   grid.querySelectorAll(".game-card").forEach(card=>{
     card.addEventListener("mouseenter",()=>{

@@ -6,6 +6,7 @@
 <title>Loots // MEHRAN</title>
 <meta name="description" content="Loots — a top-down action roguelite about drawing energy circuits through waves of enemies.">
 <link rel="stylesheet" href="../css/style.css">
+<script src="../js/project-breakdown.js?v=5" defer></script>
 </head>
 <body>
 <div class="noise"></div>
@@ -31,7 +32,7 @@
   <div class="wrap">
     <div class="project-top">
       <div>
-        <div class="project-label">02C / NEON ARENA ROGUELITE</div>
+        <div class="project-label">02D / NEON ARENA ROGUELITE</div>
         <h1 class="project-title">Loots</h1>
         <div class="project-hook">Draw a line. Close the loop. Turn the arena against its enemies.</div>
       </div>
@@ -89,15 +90,18 @@
   <div class="wrap" style="margin-top:100px;">
     <div class="eyebrow">THE BREAKDOWN</div>
     <h2>HOW I BUILT IT</h2>
-    <div class="project-note">TECHNICAL ARCHITECTURE // Breakdown diagram coming soon.</div>
+    <button class="breakdown-image-trigger" type="button" data-breakdown-image="../assets/games/loots/loots.png" data-breakdown-title="Loots system diagram" aria-label="Open full Loots system diagram">
+      <img src="../assets/games/loots/loots.png" alt="Project analysis diagram for Loots showing controls, combat, abilities, enemies, waves, and upgrade systems" loading="lazy">
+    </button>
+    <p class="breakdown-zoom-cue">Click the diagram to zoom and pan</p>
   </div>
 </section>
 </main>
 
 <nav class="project-pagination wrap" aria-label="Project navigation">
-  <a class="project-pagination-link previous" href="wind-and-physics-simulation.html" aria-label="Previous project: Wind &amp; Physics Simulation" rel="prev">
+  <a class="project-pagination-link previous" href="crescendo.html" aria-label="Previous project: Crescendo" rel="prev">
     <span class="project-pagination-arrow" aria-hidden="true">←</span>
-    <span><span class="project-pagination-label">PREVIOUS PROJECT</span><span class="project-pagination-title">Wind &amp; Physics Simulation</span></span>
+    <span><span class="project-pagination-label">PREVIOUS PROJECT</span><span class="project-pagination-title">Crescendo</span></span>
   </a>
   <a class="project-pagination-link next" href="inverted-101.html" aria-label="Next project: Inverted 101" rel="next">
     <span><span class="project-pagination-label">NEXT PROJECT</span><span class="project-pagination-title">Inverted 101</span></span>
@@ -111,5 +115,19 @@
     <div class="footer-small">One more game, then sleep. Probably.</div>
   </div>
 </footer>
+<dialog class="breakdown-lightbox" aria-label="Project breakdown image viewer">
+  <div class="breakdown-lightbox-content">
+    <div class="breakdown-lightbox-toolbar">
+      <button type="button" data-breakdown-zoom="out" aria-label="Zoom out">−</button>
+      <button type="button" data-breakdown-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" data-breakdown-zoom="reset">FIT WIDTH</button>
+      <button class="breakdown-lightbox-close" type="button" data-breakdown-close>CLOSE ×</button>
+    </div>
+    <div class="breakdown-lightbox-stage" data-breakdown-stage>
+      <img alt="">
+    </div>
+    <p class="breakdown-lightbox-hint">Pinch or scroll to zoom · Drag to pan · FIT WIDTH to reset · Esc to close</p>
+  </div>
+</dialog>
 </body>
 </html>
