@@ -1,6 +1,29 @@
 const games = [
   {
-    "num": "02A / IIIT N GAME JAM - TANTRAFIESTA ",
+    "num": "02A / 3D ACTION GAME",
+    "slug": "knight",
+    "title": "A Knight With 2 Guns",
+    "hook": "A knight, two guns, and a completely unreasonable amount of enemy wave math.",
+    "media": "assets/games/knight/knight edited4.mp4",
+    "bullets": [
+      "Swap between a fast rifle and a slow, heavy railgun.",
+      "Dash and ground-slam to stagger enemies and create space.",
+      "Survive waves that scale enemy speed, health and damage."
+    ],
+    "tags": [
+      "UNITY",
+      "C#",
+      "3D",
+      "THIRD-PERSON ACTION",
+      "WAVE SYSTEMS",
+      "COMBAT SYSTEMS",
+      "SOLO"
+    ],
+    "link": "https://mehran13579.itch.io/a-knight-with-2-guns-trapped-without-a-sun",
+    "gitRepo": "https://github.com/Mehran579/3droguelikerepo.git"
+  },
+  {
+    "num": "02B / IIIT N GAME JAM - TANTRAFIESTA ",
     "slug": "farm-simulator",
     "title": "Farm Simulator",
     "hook": "A quiet little farming RPG. Definitely nothing strange happening here.",
@@ -16,13 +39,14 @@ const games = [
       "2D",
       "NARRATIVE RPG",
       "FARMING ADVENTURE",
-      "ACTION COMBAT"
+      "ACTION COMBAT",
+      "SOLO"
     ],
     "link": "https://mehran13579.itch.io/farm-simulator",
     "gitRepo": "https://github.com/Mehran579/farm-simulator-repo-new.git",
   },
   {
-    "num": "02B / WIND PHYSICS",
+    "num": "02C / WIND PHYSICS",
     "slug": "wind-and-physics-simulation",
     "title": "Wind & Physics Simulation",
     "hook": "A real-time outdoor environment where wind, trees, leaves and physics all react together.",
@@ -37,35 +61,12 @@ const games = [
       "UNITY",
       "C#",
       "PHYSICS",
-      "WIND ZONE"
+      "WIND ZONE",
+      "SOLO"
     ],
     "link": "https://drive.google.com/drive/folders/1KovreB3hnI7imilEqqm-iBtaDjDS-G8n",
     "linkLabel": "GOOGLE DRIVE ",
     "gitRepo": "https://github.com/Mehran579/Unity_Wind_Physics_Task_MdMehran.git",
-  },
-  {
-    "num": "02C / MFG GAMBLERS' JAM",
-    "slug": "crescendo",
-    "title": "Crescendo",
-    "hook": "Tim follows the mouse. Jim follows the keys. The 11th bar changes everything.",
-    "media": "assets/games/crescendo/crescendo.mp4",
-    "bullets": [
-      "Control Tim with the mouse and Jim with the keyboard, sharing one health pool.",
-      "Yellow warnings become lethal red tiles while purple healing tiles turn green.",
-      "The 11th bar triggers a two-times-speed HYPED UP state.",
-      "Procedural club visuals react to FFT audio, lighting, cameras and player actions."
-    ],
-    "tags": [
-      "UNITY 6",
-      "C#",
-      "3D",
-      "DUAL CONTROL",
-      "RHYTHM SURVIVAL",
-      "AUDIO REACTIVE"
-    ],
-    "link": "https://mehran13579.itch.io/crescendo",
-    "linkLabel": "ITCH.IO",
-    "gitRepo": "https://github.com/Mehran579/Crescendo.git"
   },
   {
     "num": "02D / NEON ARENA ROGUELITE",
@@ -83,7 +84,8 @@ const games = [
       "C#",
       "2D",
       "ACTION ROGUELITE",
-      "CIRCUIT COMBAT"
+      "CIRCUIT COMBAT",
+      "COLLABORATIVE PROJECT"
     ],
     "link": "https://mehran13579.itch.io/loots-updated",
     "gitRepo": "https://github.com/Mehran579/loots2.git"
@@ -104,7 +106,8 @@ const games = [
       "UNITY",
       "C#",
       "2D",
-      "TROLL RUNNER"
+      "TROLL RUNNER",
+      "SOLO"
     ],
     "link": "https://mehran13579.itch.io/inverted-101",
     "gitRepo": "https://github.com/Mehran579/Inverted-101.git"
@@ -124,7 +127,8 @@ const games = [
       "UNITY",
       "C#",
       "2D",
-      "ACTION TOWER DEFENSE"
+      "ACTION TOWER DEFENSE",
+      "SOLO"
     ],
     "link": "https://mehran13579.itch.io/walking-on-shells",
     "gitRepo": "https://github.com/Mehran579/walking-on-egg-shells.git"
@@ -144,7 +148,8 @@ const games = [
       "UNITY",
       "C#",
       "PLATFORMER",
-      "STATE LOGIC"
+      "STATE LOGIC",
+      "COLLABORATIVE PROJECT"
     ],
     "link": "https://mehran13579.itch.io/marching-buddies",
     "gitRepo": "https://github.com/Mehran579/Marching-Buddies.git"
@@ -166,7 +171,8 @@ const games = [
       "3D",
       "RIGIDBODY PHYSICS",
       "NAVMESH AI",
-      "MISSILE COMBAT"
+      "MISSILE COMBAT",
+      "SOLO"
     ],
     "link": "https://drive.google.com/drive/folders/1wuJosq86xEcOhkyv9n3pV3x0jXEovHQY?usp=sharing",
     "linkLabel": "PROJECT FILES",
@@ -188,7 +194,8 @@ const games = [
       "UNITY",
       "C#",
       "3D",
-      "MIXAMO"
+      "MIXAMO",
+      "SOLO"
     ],
     "link": "https://mehran13579.itch.io/boxing-unity-25d-2nd",
     "gitRepo": "https://github.com/Mehran579/BOXXIng-2.5d.git"
@@ -208,7 +215,8 @@ const games = [
       "UNITY",
       "C#",
       "2D",
-      "ROGUELITE"
+      "ROGUELITE",
+      "SOLO"
     ],
     "link": "https://mehran13579.itch.io/dish-vs-dishwasher",
     "gitRepo": "https://github.com/Mehran579/DishWasherVsDish.git"

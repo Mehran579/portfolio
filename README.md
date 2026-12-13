@@ -16,8 +16,8 @@ My personal game dev portfolio: a loud, paper-and-ink, **neo-brutalist** site wi
 | Section | What it is |
 | --- | --- |
 | **Hero** | Who I am, four competing taglines, and a taped-on photo card with a "bug count: classified" |
-| **01 / Technical centerpiece** | The flagship: *A Knight With 2 Guns: Trapped Without a Sun*, with an autoplaying clip, a spec grid, and links |
-| **02 / Shipped games** | A card grid of the ten other games, each with a looping video, a hook, bullets, tags, and links |
+| **01 / Technical centerpiece** | *Crescendo*, with a 16:9 gameplay clip, rhythm-system specs, and a J-shaped layout with full-width CTAs that stacks on narrow screens |
+| **02 / Shipped games** | A card grid beginning with *A Knight With 2 Guns*, followed by the other nine games, each with a looping video, a hook, bullets, tags, and links |
 | **03 / Unfinished on purpose** | The "Currently Cooking" prototypes: *Back of a Notebook*, *Desk Bud*, and *DA Beach* |
 | **04 / The devlog entry** | The honest "boring stuff" about me, followed by a full-width skills list |
 | **05 / Receipts** | Devlog and itch.io links |
@@ -29,19 +29,19 @@ Every project also gets its **own project page** with a hero video and a "what I
 
 ## 🎮 The Projects
 
-| Project | Jam / context | Play | Code |
-| --- | --- | --- | --- |
-| **A Knight With 2 Guns** *(flagship)* | 3D third-person wave shooter | [itch.io](https://mehran13579.itch.io/a-knight-with-2-guns-trapped-without-a-sun) | [repo](https://github.com/Mehran579/3droguelikerepo) |
-| **Farm Simulator** | IIIT N Game Jam: Tantrafiesta | [itch.io](https://mehran13579.itch.io/farm-simulator) | [repo](https://github.com/Mehran579/farm-simulator-repo-new) |
-| **Wind & Physics Simulation** | Technical task | [Google Drive](https://drive.google.com/drive/folders/1KovreB3hnI7imilEqqm-iBtaDjDS-G8n) | [repo](https://github.com/Mehran579/Unity_Wind_Physics_Task_MdMehran) |
-| **Crescendo** | MFG Gamblers' Jam | [itch.io](https://mehran13579.itch.io/crescendo) | [repo](https://github.com/Mehran579/Crescendo) |
-| **Loots** | Neon Arena Roguelite | [itch.io](https://mehran13579.itch.io/loots-updated) | [repo](https://github.com/Mehran579/loots2) |
-| **Inverted 101** | Geek N Jam | [itch.io](https://mehran13579.itch.io/inverted-101) | [repo](https://github.com/Mehran579/Inverted-101) |
-| **Walking on Shells** | Club Club Jam Jam | [itch.io](https://mehran13579.itch.io/walking-on-shells) | [repo](https://github.com/Mehran579/walking-on-egg-shells) |
-| **Marching Buddies** | Brainless Game Jam 2026 | [itch.io](https://mehran13579.itch.io/marching-buddies) | [repo](https://github.com/Mehran579/Marching-Buddies) |
-| **Drone Sim** | Unity skill assessment prototype | [project files](https://drive.google.com/drive/folders/1wuJosq86xEcOhkyv9n3pV3x0jXEovHQY?usp=sharing) | [repo](https://github.com/Mehran579/unity-skill-assement-task-mehran) |
-| **Boxing 2.5D** | First hands with 3D | [itch.io](https://mehran13579.itch.io/boxing-unity-25d-2nd) | [repo](https://github.com/Mehran579/BOXXIng-2.5d) |
-| **Dishwasher vs Dish** | Roguelite | [itch.io](https://mehran13579.itch.io/dish-vs-dishwasher) | [repo](https://github.com/Mehran579/DishWasherVsDish) |
+| Project | Project type | Jam / context | Play | Code |
+| --- | --- | --- | --- | --- |
+| **Crescendo** *(technical centerpiece)* | Collaborative project | MFG Gamblers' Jam rhythm survival game | [itch.io](https://mehran13579.itch.io/crescendo) | [repo](https://github.com/Mehran579/Crescendo) |
+| **A Knight With 2 Guns** | Solo | 3D third-person wave shooter | [itch.io](https://mehran13579.itch.io/a-knight-with-2-guns-trapped-without-a-sun) | [repo](https://github.com/Mehran579/3droguelikerepo) |
+| **Farm Simulator** | Solo | IIIT N Game Jam: Tantrafiesta | [itch.io](https://mehran13579.itch.io/farm-simulator) | [repo](https://github.com/Mehran579/farm-simulator-repo-new) |
+| **Wind & Physics Simulation** | Solo | Technical task | [Google Drive](https://drive.google.com/drive/folders/1KovreB3hnI7imilEqqm-iBtaDjDS-G8n) | [repo](https://github.com/Mehran579/Unity_Wind_Physics_Task_MdMehran) |
+| **Loots** | Collaborative project | Neon Arena Roguelite | [itch.io](https://mehran13579.itch.io/loots-updated) | [repo](https://github.com/Mehran579/loots2) |
+| **Inverted 101** | Solo | Geek N Jam | [itch.io](https://mehran13579.itch.io/inverted-101) | [repo](https://github.com/Mehran579/Inverted-101) |
+| **Walking on Shells** | Solo | Club Club Jam Jam | [itch.io](https://mehran13579.itch.io/walking-on-shells) | [repo](https://github.com/Mehran579/walking-on-egg-shells) |
+| **Marching Buddies** | Collaborative project | Brainless Game Jam 2026 | [itch.io](https://mehran13579.itch.io/marching-buddies) | [repo](https://github.com/Mehran579/Marching-Buddies) |
+| **Drone Sim** | Solo | Unity skill assessment prototype | [project files](https://drive.google.com/drive/folders/1wuJosq86xEcOhkyv9n3pV3x0jXEovHQY?usp=sharing) | [repo](https://github.com/Mehran579/unity-skill-assement-task-mehran) |
+| **Boxing 2.5D** | Solo | First hands with 3D | [itch.io](https://mehran13579.itch.io/boxing-unity-25d-2nd) | [repo](https://github.com/Mehran579/BOXXIng-2.5d) |
+| **Dishwasher vs Dish** | Solo | Roguelite | [itch.io](https://mehran13579.itch.io/dish-vs-dishwasher) | [repo](https://github.com/Mehran579/DishWasherVsDish) |
 
 **Currently cooking:** *Back of a Notebook* (a pen-drawn metroidvania), *Desk Bud* (a desktop 20-20-20 eye-rest buddy), and *DA Beach* (a troll game with a Pokémon-style fight nobody asked for).
 
@@ -55,7 +55,7 @@ Every project also gets its **own project page** with a hero video and a "what I
 - **Full-width skills row.** The About section keeps the personal devlog and skills list in separate rows. Skills are ordered from core Unity/C# gameplay programming, through gameplay and technical systems, to production, collaboration, and art tools; project-backed additions include NavMesh AI, dialogue events, wind simulation, physics-driven flight, roguelite progression, and audio-reactive systems.
 - **Media fallbacks.** The renderer picks a `<video>` or `<img>` from the file extension, and shows a "slot" placeholder if the media is missing or fails to load.
 - **Project analysis viewer.** Where a project page includes a flowchart, it opens in a native `<dialog>` lightbox with **mouse wheel zoom, drag to pan, pinch zoom on touch, and zoom buttons** (`js/project-breakdown.js`). Zoom ranges from 1× to 6× and panning is clamped to the image bounds.
-- **Responsive.** Layouts adapt at **800px** and **500px** breakpoints.
+- **Responsive.** Layouts adapt at **1100px**, **800px**, and **500px** breakpoints.
 - **Cache busting** with `?v=` query strings on the stylesheet and scripts.
 
 ---
@@ -138,10 +138,10 @@ portfolio/
 ├── index.html               # Homepage
 ├── cooking.html             # Currently Cooking page
 ├── games/                   # One page per project
-│   ├── knight.html          # Flagship
+│   ├── crescendo.html       # Technical centerpiece
+│   ├── knight.html          # First card after the centerpiece
 │   ├── farm-simulator.html
 │   ├── wind-and-physics-simulation.html
-│   ├── crescendo.html
 │   ├── loots.html
 │   ├── inverted-101.html
 │   ├── walking-on-shells.html

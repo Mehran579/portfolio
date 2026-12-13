@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MEHRAN // GAME DEV</title>
-<meta name="description" content="Mehran — self-taught indie game developer and first-year IT student at ADGIPS, Delhi. Six shipped games, too many prototypes.">
-<link rel="stylesheet" href="css/style.css?v=4">
-<script src="js/games.js?v=4" defer></script><script src="js/main.js" defer></script><script src="js/games-renderer.js?v=4" defer></script></head>
+<meta name="description" content="Mehran — self-taught Unity game developer and first-year IT student at ADGIPS, Delhi. A technical portfolio featuring Crescendo and ten other projects.">
+<link rel="stylesheet" href="css/style.css?v=7">
+<script src="js/games.js?v=6" defer></script><script src="js/main.js" defer></script><script src="js/games-renderer.js?v=4" defer></script></head>
 <body>
 <div class="noise"></div>
 
@@ -25,7 +25,7 @@
     <div>
       <div class="kicker">solo indie dev / first-year IT student / Delhi / self-taught / currently shipping things</div>
       <h1>I make games about <span class="stroke">knights</span>, chickens &amp; dish soap.</h1>
-      <p class="hero-copy"><span data-project-count="total">Nine</span> projects in the portfolio, including the technical centerpiece. Several unfinished prototypes lurking in the project folder. Zero studio experience. A frankly unreasonable amount of time spent making systems do stupid things.</p>
+      <p class="hero-copy"><span data-project-count="total">Eleven</span> projects in the portfolio, including the technical centerpiece. Several unfinished prototypes lurking in the project folder. Zero studio experience. A frankly unreasonable amount of time spent making systems do stupid things.</p>
       <div class="tagline-options">
         <div class="tagline"><b>TAGLINE 01</b> — I make games about knights with railguns, chickens with shotguns, and dish soap fighting for its life.</div>
         <div class="tagline"><b>TAGLINE 02</b> — Programmer first. Indie dev second. Professional enemy of scope creep.</div>
@@ -43,34 +43,35 @@
 <section class="flagship" id="flagship">
   <div class="wrap">
     <div class="section-head">
-      <div><div class="eyebrow">01 / technical centerpiece</div><h2>KNIGHT WITH 2 GUNS</h2></div>
-      <div class="section-note">A third-person action game where a knight solves problems with either a fast weak rifle or a slow strong railgun. Mostly the problems are enemies. Sometimes the problem is Unity.</div>
+      <div><div class="eyebrow">01 / technical centerpiece</div><h2>CRESCENDO</h2></div>
+      <div class="section-note">A rhythm survival game about keeping two characters alive on a 5x5 dance floor. The music drives the patterns; the 11th bar turns the whole game up.</div>
     </div>
     <div class="flagship-grid">
       <div class="media" id="flagship-media">
-        <video autoplay muted loop playsinline>
-          <source src="assets/games/knight/knight edited flaghship1.mp4" type="video/mp4">
+        <video autoplay muted loop playsinline preload="metadata" aria-label="Crescendo gameplay">
+          <source src="assets/games/crescendo/crescendo.mp4" type="video/mp4">
         </video>
-      <!-- <div class="hud"><span class="tl">HP ████████░░</span><span class="tr">WAVE 07</span><span class="bl">SCORE 004280</span><span class="br">RAILGUN READY</span></div> -->
-      </div> 
+      </div>
       <article class="flagship-info">
-        <h3>A Knight With 2 Guns: Trapped Without a Sun</h3>
-        <p><b>3D third-person action / KayKit assets / built in Unity.</b> The biggest technical project here: fast rifle + slow railgun, dash, ground-slam knockback, freelook camera and increasingly rude enemy waves.</p>
+        <h3>Crescendo</h3>
+        <p><b>Unity 6 rhythm arcade survival / MFG Gamblers' Jam.</b> Control Tim with mouse clicks and Jim with the keyboard across a 5x5 disco floor. They share health and score as tile patterns, healing zones, and ten tracks build toward a bar-11 HYPED UP state.</p>
         <div class="specs">
-          <div class="spec"><b>Combat</b><small>Rifle, railgun, dash, slam</small></div>
-          <div class="spec"><b>Waves</b><small>Speed / HP / damage scaling</small></div>
-          <div class="spec"><b>Systems</b><small>State management + spawner</small></div>
-          <div class="spec"><b>Presentation</b><small>Shaders, particles, trail, shockwave</small></div>
-          <div class="spec"><b>UI</b><small>Health, enemy stats, score, wave</small></div>
-          <div class="spec"><b>Camera</b><small>Third-person freelook setup</small></div>
-        </div>
-        <div class="tags"><span class="tag">UNITY</span><span class="tag">C#</span><span class="tag">3D</span><span class="tag">FSM</span><span class="tag">SHADERS</span><span class="tag">PARTICLES</span></div>
-        <div class="card-actions">
-          <a class="button" href="games/knight.html">VIEW PROJECT →</a>
-          <a class="button secondary" href="https://mehran13579.itch.io/a-knight-with-2-guns-trapped-without-a-sun" target="_blank" rel="noopener">ITCH.IO LINK →</a>
-          <span class="button secondary" aria-disabled="true" title="https://github.com/Mehran579/3droguelikerepo.git">GIT REPO →</span>
+          <div class="spec"><b>Game Loop</b><small>5x5 floor / escalating tile patterns</small></div>
+          <div class="spec"><b>Dual Control</b><small>Mouse for Tim / keyboard for Jim</small></div>
+          <div class="spec"><b>Rhythm System</b><small>Ten tracks / bar-11 HYPED UP state</small></div>
+          <div class="spec"><b>Shared Run</b><small>One health pool / shared score</small></div>
+          <div class="spec"><b>Game Systems</b><small>Pattern state / damage / healing</small></div>
+          <div class="spec"><b>Reactive Stage</b><small>FFT-driven lighting, visuals and cameras</small></div>
         </div>
       </article>
+      <div class="flagship-foot">
+        <div class="tags"><span class="tag">UNITY 6</span><span class="tag">C#</span><span class="tag">3D</span><span class="tag">DUAL CONTROL</span><span class="tag">RHYTHM SURVIVAL</span><span class="tag">AUDIO REACTIVE</span><span class="tag">COLLABORATIVE PROJECT</span></div>
+        <div class="card-actions">
+          <a class="button" href="games/crescendo.html">VIEW PROJECT →</a>
+          <a class="button secondary" href="https://mehran13579.itch.io/crescendo" target="_blank" rel="noopener">PLAY ON ITCH.IO →</a>
+          <a class="button secondary" href="https://github.com/Mehran579/Crescendo.git" target="_blank" rel="noopener">VIEW SOURCE →</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -78,7 +79,7 @@
 <section class="games" id="games">
 <div class="wrap">
   <div class="section-head">
-    <div><div class="eyebrow">02 / shipped games</div><h2>THE OTHER<br><span data-project-count="other">Eight</span></h2></div>
+    <div><div class="eyebrow">02 / shipped games</div><h2>THE OTHER<br><span data-project-count="other">Ten</span></h2></div>
     <div class="section-note">Small games, jam games, a weekend itch. Finished beats perfect.</div>
   </div>
   <div class="game-grid" id="game-grid"></div>
