@@ -26,6 +26,7 @@ const games = [
     "num": "02B / IIIT N GAME JAM - TANTRAFIESTA ",
     "slug": "farm-simulator",
     "title": "Farm Simulator",
+    "award": "2ND RUNNER-UP",
     "hook": "A quiet little farming RPG. Definitely nothing strange happening here.",
     "media": "assets/games/farm-SImulator/farmSImulator.mp4",
     "bullets": [
@@ -94,6 +95,7 @@ const games = [
     "num": "02E / GEEK N JAM",
     "slug": "inverted-101",
     "title": "Inverted 101",
+    "award": "2ND RUNNER-UP",
     "hook": "The floor is the ceiling. The ceiling is also the floor. The rest is booby-trapped. Good luck.",
     "media": "assets/games/inverted-101/inverted edited.mp4",
     "bullets": [

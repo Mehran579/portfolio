@@ -36,6 +36,7 @@ function renderGames(){
   grid.innerHTML=games.map((game,index)=>`
     <article class="game-card">
       <a class="card-overlay" href="games/${game.slug}.html" aria-label="View ${game.title} project"></a>
+      ${game.award ? `<span class="game-award">${game.award}</span>` : ""}
       <div class="game-art ${game.media?"has-media":""}">
         ${mediaMarkup(game)}
         <span class="slot game-media-placeholder">SCREENSHOT / GIF SLOT</span>

@@ -15,8 +15,8 @@ My personal game dev portfolio: a loud, paper-and-ink, **neo-brutalist** site wi
 
 | Section | What it is |
 | --- | --- |
-| **Hero** | Who I am, four competing taglines, and a taped-on photo card with a "bug count: classified" |
-| **01 / Technical centerpiece** | *Crescendo*, with a 16:9 gameplay clip, rhythm-system specs, and a J-shaped layout with full-width CTAs that stacks on narrow screens |
+| **Hero** | Who I am, four competing taglines, and a photo card with a "bug count: classified" |
+| **01 / Technical centerpiece** | *Crescendo*, with a 16:9 gameplay clip floating over one continuous cream details-and-CTA panel, full-width CTAs, and a clean stacked phone layout |
 | **02 / Shipped games** | A card grid beginning with *A Knight With 2 Guns*, followed by the other nine games, each with a looping video, a hook, bullets, tags, and links |
 | **03 / Unfinished on purpose** | The "Currently Cooking" prototypes: *Back of a Notebook*, *Desk Bud*, and *DA Beach* |
 | **04 / The devlog entry** | The honest "boring stuff" about me, followed by a full-width skills list |
@@ -33,10 +33,10 @@ Every project also gets its **own project page** with a hero video and a "what I
 | --- | --- | --- | --- | --- |
 | **Crescendo** *(technical centerpiece)* | Collaborative project | MFG Gamblers' Jam rhythm survival game | [itch.io](https://mehran13579.itch.io/crescendo) | [repo](https://github.com/Mehran579/Crescendo) |
 | **A Knight With 2 Guns** | Solo | 3D third-person wave shooter | [itch.io](https://mehran13579.itch.io/a-knight-with-2-guns-trapped-without-a-sun) | [repo](https://github.com/Mehran579/3droguelikerepo) |
-| **Farm Simulator** | Solo | IIIT N Game Jam: Tantrafiesta | [itch.io](https://mehran13579.itch.io/farm-simulator) | [repo](https://github.com/Mehran579/farm-simulator-repo-new) |
+| **Farm Simulator** *(2nd runner-up)* | Solo | IIIT N Game Jam: Tantrafiesta | [itch.io](https://mehran13579.itch.io/farm-simulator) | [repo](https://github.com/Mehran579/farm-simulator-repo-new) |
 | **Wind & Physics Simulation** | Solo | Technical task | [Google Drive](https://drive.google.com/drive/folders/1KovreB3hnI7imilEqqm-iBtaDjDS-G8n) | [repo](https://github.com/Mehran579/Unity_Wind_Physics_Task_MdMehran) |
 | **Loots** | Collaborative project | Neon Arena Roguelite | [itch.io](https://mehran13579.itch.io/loots-updated) | [repo](https://github.com/Mehran579/loots2) |
-| **Inverted 101** | Solo | Geek N Jam | [itch.io](https://mehran13579.itch.io/inverted-101) | [repo](https://github.com/Mehran579/Inverted-101) |
+| **Inverted 101** *(2nd runner-up)* | Solo | Geek N Jam | [itch.io](https://mehran13579.itch.io/inverted-101) | [repo](https://github.com/Mehran579/Inverted-101) |
 | **Walking on Shells** | Solo | Club Club Jam Jam | [itch.io](https://mehran13579.itch.io/walking-on-shells) | [repo](https://github.com/Mehran579/walking-on-egg-shells) |
 | **Marching Buddies** | Collaborative project | Brainless Game Jam 2026 | [itch.io](https://mehran13579.itch.io/marching-buddies) | [repo](https://github.com/Mehran579/Marching-Buddies) |
 | **Drone Sim** | Solo | Unity skill assessment prototype | [project files](https://drive.google.com/drive/folders/1wuJosq86xEcOhkyv9n3pV3x0jXEovHQY?usp=sharing) | [repo](https://github.com/Mehran579/unity-skill-assement-task-mehran) |
